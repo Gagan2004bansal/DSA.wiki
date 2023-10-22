@@ -3,6 +3,6 @@
 **_click below to know more_**
 ***
 
-* Home
+* [Home](https://github.com/Gagan2004bansal/DSA/wiki)
 * [Array](https://github.com/Gagan2004bansal/DSA/wiki/Array)
 * Searching
