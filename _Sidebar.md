@@ -4,5 +4,5 @@
 ***
 
 * Home
-* Array
+* [Array](https://github.com/Gagan2004bansal/DSA/wiki/Array)
 * Searching
